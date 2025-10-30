@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Smuggle Small Package", "location": "Tijuana", "reward": 200, "xp": 25, "risk": "low", "cooldown": 3600 },
+  { "id": 2, "name": "Hold Up", "location": "Los Angeles", "reward": 500, "xp": 60, "risk": "medium", "cooldown": 7200 },
+  { "id": 3, "name": "Intercept Shipment", "location": "San Diego", "reward": 1200, "xp": 150, "risk": "high", "cooldown": 14400 },
+  { "id": 4, "name": "Run Cash", "location": "Phoenix", "reward": 350, "xp": 40, "risk": "medium", "cooldown": 3600 }
+]

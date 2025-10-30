@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Pistol", "price": 200 },
+  { "id": 2, "name": "Small Package", "price": 50 },
+  { "id": 3, "name": "Armor Vest", "price": 300 }
+]

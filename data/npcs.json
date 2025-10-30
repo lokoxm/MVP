@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Joaquin", "role": "dealer", "strength": 4, "reward": 50 },
+  { "id": 2, "name": "Rosa", "role": "buyer", "strength": 6, "reward": 80 },
+  { "id": 3, "name": "Viktor", "role": "muscle", "strength": 8, "reward": 150 }
+]
